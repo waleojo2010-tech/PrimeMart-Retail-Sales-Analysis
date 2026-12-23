@@ -1,0 +1,7 @@
+PRIMEMART DATA CLEANING LOG
+========================================
+Initial rows: 250
+Initial duplicates: 1
+Rows after deduplication: 249
+Remaining duplicates: 0
+Duplicate records removed: 1

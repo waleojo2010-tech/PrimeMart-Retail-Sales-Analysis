@@ -1,0 +1,79 @@
+PRIMEMART RETAIL SALES 2025
+BUSINESS PERFORMANCE REPORT
+=============================================
+
+KEY PERFORMANCE INDICATORS
+---------------------------------------------
+Transaction records: 249
+Total recorded sales: NGN 62,350,667.00
+Total units sold: 1,014
+Average recorded sales: NGN 250,404.29
+
+SALES BY PRODUCT
+---------------------------------------------
+Product
+Smartphone           17965350.0
+LED Television       15273150.0
+Office Chair          5467200.0
+Study Table           5006500.0
+Blender               3724760.0
+Rice 50kg             3684750.0
+Sneakers              3069780.0
+Electric Kettle       1385280.0
+Bluetooth Speaker     1325120.0
+Women's Dress         1283530.0
+Men's Shirt           1155750.0
+Perfume               1102420.0
+Vegetable Oil 5L       920460.0
+Body Lotion            622285.0
+Unknown                285000.0
+Sugar 1kg               79332.0
+
+SALES BY BRANCH
+---------------------------------------------
+Branch
+Abuja Wuse          14040675.0
+Abeokuta            13116526.0
+Ibadan Ring Road    12413901.0
+Lagos Ikeja         11440200.0
+Ilorin Central      11339365.0
+
+MONTHLY SALES ANALYSIS
+---------------------------------------------
+Month
+2025-01    6092781.0
+2025-02    3954455.0
+2025-03    6635675.0
+2025-04    6762960.0
+2025-05    3486615.0
+2025-06    4499245.0
+2025-07    5430080.0
+2025-08    2536035.0
+2025-09    6420106.0
+2025-10    5820365.0
+2025-11    4173650.0
+2025-12    6485975.0
+Freq: M
+
+Highest sales month: 2025-04
+Lowest sales month: 2025-08
+
+QUARTERLY SALES ANALYSIS
+---------------------------------------------
+Quarter
+2025Q1    16682911.0
+2025Q2    14748820.0
+2025Q3    14386221.0
+2025Q4    16479990.0
+Freq: Q-DEC
+
+Highest sales quarter: 2025Q1
+Lowest sales quarter: 2025Q3
+
+DATA QUALITY NOTICE
+---------------------------------------------
+Overall recorded sales include all 249 transactions.
+Monthly and quarterly analysis excludes PM0075 because its transaction date is missing.
+Sales excluded from time-based analysis: NGN 52,725.00
+Two transactions have unresolved financial anomalies: PM0147 and PM0174.
+PM0038 has missing units sold, while PM0022 has an unidentified product.

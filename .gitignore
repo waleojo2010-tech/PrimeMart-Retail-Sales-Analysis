@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+archive/
+PROJECT_PROGRESS.txt
+PROJECT_PROGRESS_backup_*.txt

@@ -1,0 +1,62 @@
+PRIMEMART RETAIL SALES 2025
+EXPLORATORY DATA ANALYSIS REPORT
+==================================================
+
+1. DATASET DIMENSIONS
+(249, 11)
+
+2. COLUMN NAMES
+['Order_ID', 'Order_Date', 'Branch', 'City', 'Product', 'Category', 'Units_Sold', 'Unit_Price_NGN', 'Discount_Rate', 'Payment_Method', 'Sales_NGN']
+
+3. DATA TYPES
+Order_ID              str
+Order_Date            str
+Branch                str
+City                  str
+Product               str
+Category              str
+Units_Sold        float64
+Unit_Price_NGN      int64
+Discount_Rate     float64
+Payment_Method        str
+Sales_NGN         float64
+dtype: object
+
+4. MISSING VALUES
+Order_ID          0
+Order_Date        1
+Branch            0
+City              0
+Product           0
+Category          0
+Units_Sold        1
+Unit_Price_NGN    0
+Discount_Rate     0
+Payment_Method    0
+Sales_NGN         0
+dtype: int64
+
+5. DUPLICATE RECORDS
+0
+
+6. NUMERICAL SUMMARY
+       Units_Sold  ...     Sales_NGN
+count  248.000000  ...  2.490000e+02
+mean     4.088710  ...  2.504043e+05
+std      1.952937  ...  3.567146e+05
+min      1.000000  ...  2.200000e+03
+25%      2.000000  ...  5.000000e+04
+50%      4.000000  ...  9.642500e+04
+75%      6.000000  ...  2.660000e+05
+max      7.000000  ...  1.995000e+06
+
+[8 rows x 4 columns]
+
+7. CATEGORICAL SUMMARY
+       Order_ID  ... Payment_Method
+count       249  ...            249
+unique      248  ...              5
+top      PM0205  ...           Cash
+freq          2  ...             78
+
+[4 rows x 7 columns]

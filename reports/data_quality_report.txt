@@ -1,0 +1,13 @@
+PRIMEMART DATA QUALITY REPORT
+=============================================
+Total records: 249
+Total columns: 11
+
+DATA QUALITY CHECKS
+---------------------------------------------
+Missing Order Date: 1
+Missing Units Sold: 1
+Negative Unit Price: 1
+Invalid Discount Rate: 1
+
+Total flagged issues: 4
